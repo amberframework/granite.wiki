@@ -53,7 +53,7 @@ This will create a file under `db/migrations`. Let's open it and define our post
 -- +micrate Up
 -- SQL in section 'Up' is executed when this migration is applied
 CREATE TABLE posts(
-  id BIGINT PRIMARY KEY,
+  id BIGSERIAL PRIMARY KEY,
   title VARCHAR NOT NULL,
   body TEXT NOT NULL,
   created_at TIMESTAMP,
